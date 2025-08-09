@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env
+.venv/
+venv/
+env/
+*.sqlite3
+*.db
+*.log
+
+# FastAPI/Uvicorn
+instance/
+*.pid
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node/Vite/Vue
+node_modules/
+dist/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+*.env.local
+*.env.*.local
+
+# Vite
+.vite/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Misc
+*.swp
+*.swo
+.idea/
+*.iml
+*.bak
+*.tmp
+
+# Privacidad
+.github/
+PASOS.md
